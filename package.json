@@ -1,0 +1,33 @@
+{
+  "name": "globe-radio",
+  "version": "1.0.0",
+  "description": "Globe Radio – Weltradio auf einem 3D-Globus mit Songerkennung und Spotify-Weiterleitung",
+  "main": "server/index.js",
+  "scripts": {
+    "start": "node server/index.js",
+    "dev": "node --watch server/index.js",
+    "test": "node scripts/selftest.js"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "dotenv": "^18.0.10",
+    "express": "^4.22.3",
+    "globe.gl": "^2.46.2",
+    "hls.js": "^1.7.4"
+  },
+  "type": "module",
+  "engines": {
+    "node": ">=18.17"
+  },
+  "private": true,
+  "keywords": [
+    "radio",
+    "globe",
+    "3d",
+    "internet-radio",
+    "radio-browser",
+    "spotify",
+    "now-playing",
+    "pwa"
+  ]
+}
